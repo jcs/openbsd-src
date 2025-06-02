@@ -298,3 +298,8 @@ file	dev/i2c/iasuskbd.c			iasuskbd
 device	hpec
 attach	hpec at i2c
 file	dev/i2c/hpec.c				hpec
+
+# Toshiba TC3589x MFDs
+device	tcmfd: wskbddev
+attach	tcmfd at i2c
+file	dev/i2c/tcmfd.c				tcmfd
